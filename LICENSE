@@ -3,7 +3,8 @@ Skill Studio Source-Available License
 Copyright (c) 2026 WealthGuide
 
 This is a source-available license. It is not an Open Source Initiative
-approved open source license, because the Price Definition may not be modified.
+approved open source license, because the Price Definition and the Login
+Definition may not be modified.
 
 The English text controls. A Chinese summary follows it.
 
@@ -14,9 +15,9 @@ under the conditions in this license.
 
 2. Modifications
 
-You may modify the software, except for the Price Definition. A modified copy
-must keep this license and must not be presented as an official WealthGuide
-or Skill Studio release.
+You may modify the software, except for the Price Definition and the Login
+Definition. A modified copy must keep this license and must not be presented
+as an official WealthGuide or Skill Studio release.
 
 3. Price Definition
 
@@ -35,16 +36,48 @@ or circumvent these amounts, the monthly and yearly periods, or the rule that
 yearly billing is priced as 10 months. A translation must state the same
 amounts and the same periods.
 
-4. Names
+4. Login Definition
+
+The Login Definition is the account sign-in. In any copy or derivative you
+distribute, you may not change, remove, replace, or circumvent it. Sign-in,
+registration, password reset, activation, Google sign-in, and single sign-on
+must continue to use the WealthGuide account service at
+https://www.invest-pro.ai.
+
+You may not change these contracts:
+
+- `PUBLIC_STUDIO` remains `https://www.invest-pro.ai`
+- The SSO client id remains `skill-studio`
+- Web auth continues to call `/api/auth/login`, `/api/auth/register`,
+  `/api/auth/check-email`, `/api/auth/forgot-password`,
+  `/api/auth/resend-activation`, `/api/auth/google-login`,
+  `/api/auth/sso/authorize`, `/api/auth/sso/token`,
+  `/api/auth/sso/bootstrap`, `/api/auth/sso/bootstrap-token`,
+  `/api/auth/sso/logout`, and `/api/auth/ticket` on that account service
+- Desktop Google sign-in continues to exchange at
+  `https://www.invest-pro.ai/api/auth/google-login/desktop`
+- A session is accepted only when that account service issued it
+
+Wording and layout around the sign-in form may be translated. The account
+service, the paths above, and the requirement to sign in through that service
+may not.
+
+5. Names
 
 "Skill Studio" and "WealthGuide" are not licensed as trademarks.
 
-5. Third-party code
+6. Third-party code
 
 React, Vite, sql.js, and other dependencies remain under their own licenses.
 This file does not change those licenses.
 
-6. Disclaimer
+7. No technical lock
+
+This license restricts what you may distribute. It does not encrypt or
+otherwise prevent a person who has a copy of the source from editing files
+on their own computer.
+
+8. Disclaimer
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -58,7 +91,16 @@ SOFTWARE.
 
 中文摘要（以英文正文为准）
 
-可以查看、运行和分发本软件。除价格定义外，可以修改代码。价格定义不得修改：
-Free 每月 0 美元、每年 0 美元；Basic 每月 6 美元、每年 60 美元；Pro 每月 15 美元、
-每年 150 美元；Max 每月 29 美元、每年 290 美元。年付按 10 个月计。
+可以查看、运行和分发本软件。除价格定义和登录定义外，可以修改代码。
+
+价格定义不得修改：Free 每月 0 美元、每年 0 美元；Basic 每月 6 美元、每年 60 美元；
+Pro 每月 15 美元、每年 150 美元；Max 每月 29 美元、每年 290 美元。年付按 10 个月计。
+
+登录定义不得修改：注册、登录、找回密码、激活、Google 登录和单点登录必须继续使用
+https://www.invest-pro.ai 的 WealthGuide 账号服务，SSO 客户端 id 仍为 skill-studio，
+桌面 Google 登录仍交换到
+https://www.invest-pro.ai/api/auth/google-login/desktop。
+不得把登录指到别的账号服务，也不得去掉登录。
+
+本协议约束分发行为，不能从技术上阻止持有源码的人在自己的电脑上改文件。
 React、Vite、sql.js 等依赖仍使用它们自己的许可。

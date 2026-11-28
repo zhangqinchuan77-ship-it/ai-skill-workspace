@@ -770,6 +770,7 @@ const STUDIO_PLANS = [
 ];
 const HOST = "http://127.0.0.1:8787";
 const appliedAuth = new Set();
+// Login Definition. The LICENSE prohibits pointing sign-in at another account service.
 const PUBLIC_STUDIO = "https://www.invest-pro.ai";
 function pluginSession() {
   return typeof window !== "undefined" && (window.__SKILL_STUDIO_PLUGIN__ === true || window.location.port === "5197");
@@ -785,6 +786,7 @@ function studioAuthOrigin() {
 function authUrl(pathname) {
   return new URL(pathname, pluginSession() ? window.location.origin : studioAuthOrigin());
 }
+// Login Definition. The LICENSE requires this SSO client id.
 const SSO_CLIENT = "skill-studio";
 const SSO_STATE_KEY = "wealthguide:sso:skill-studio:state";
 const SSO_ATTEMPT_KEY = "wealthguide:sso:skill-studio:silent-attempt";
