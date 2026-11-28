@@ -2,7 +2,6 @@
 const http = require('node:http');
 const { randomBytes, createHash, timingSafeEqual } = require('node:crypto');
 const { callbackPage } = require('./google-callback-page.cjs');
-// Login Definition. The LICENSE prohibits changing this exchange URL.
 const EXCHANGE_URL = 'https://www.invest-pro.ai/api/auth/google-login/desktop';
 const random = () => randomBytes(32).toString('base64url');
 const same = (a, b) => typeof a === 'string' && Buffer.byteLength(a) === Buffer.byteLength(b) && timingSafeEqual(Buffer.from(a), Buffer.from(b));

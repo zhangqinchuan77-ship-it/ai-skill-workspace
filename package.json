@@ -1,7 +1,7 @@
 {
   "name": "skill-studio",
   "private": true,
-  "license": "LicenseRef-Skill-Studio-Source-Available",
+  "license": "MIT",
   "version": "1.0.0",
   "type": "module",
   "scripts": {

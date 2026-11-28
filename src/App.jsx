@@ -761,7 +761,6 @@ function skillProjectFiles(title, template = "skill", rootName = "") {
 
 const SAMPLE_TABS = [SAMPLE_SKILL, SAMPLE_MAIN, SAMPLE_README];
 const WORKSPACE_KEY = "skill-studio-workspace";
-// Price Definition. The LICENSE prohibits changing these amounts, periods, or the 10-month yearly rule.
 const STUDIO_PLANS = [
   { id: "free", name: "Free", monthly: 0, yearly: 0, projects: 1, runsPerMonth: 30, debug: false, agent: false, audit: false, en: ["Basic editing", "1 project", "Limited Skill runs", "Community support"], zh: ["基础编辑", "1 个项目", "有限 Skill 运行", "社区支持"] },
   { id: "basic", name: "Basic", monthly: 6, yearly: 60, projects: 3, runsPerMonth: 300, debug: true, agent: true, audit: false, en: ["Full editing, debugging, and Agent mode", "3 projects", "Higher quota", "Priority email"], zh: ["完整编辑+调试+Agent", "3 个项目", "更高额度", "优先邮件"] },
@@ -770,7 +769,6 @@ const STUDIO_PLANS = [
 ];
 const HOST = "http://127.0.0.1:8787";
 const appliedAuth = new Set();
-// Login Definition. The LICENSE prohibits pointing sign-in at another account service.
 const PUBLIC_STUDIO = "https://www.invest-pro.ai";
 function pluginSession() {
   return typeof window !== "undefined" && (window.__SKILL_STUDIO_PLUGIN__ === true || window.location.port === "5197");
@@ -786,7 +784,6 @@ function studioAuthOrigin() {
 function authUrl(pathname) {
   return new URL(pathname, pluginSession() ? window.location.origin : studioAuthOrigin());
 }
-// Login Definition. The LICENSE requires this SSO client id.
 const SSO_CLIENT = "skill-studio";
 const SSO_STATE_KEY = "wealthguide:sso:skill-studio:state";
 const SSO_ATTEMPT_KEY = "wealthguide:sso:skill-studio:silent-attempt";

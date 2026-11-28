@@ -4,7 +4,7 @@
   "description": "Local IDE for Agent Skills. Editor, terminal, debug, and Git stay on this computer. Account and catalog stay on invest-pro.ai.",
   "version": "0.1.12",
   "publisher": "wealthguide",
-  "license": "LicenseRef-Skill-Studio-Source-Available",
+  "license": "MIT",
   "homepage": "https://www.invest-pro.ai",
   "icon": "media/icon.png",
   "engines": {
