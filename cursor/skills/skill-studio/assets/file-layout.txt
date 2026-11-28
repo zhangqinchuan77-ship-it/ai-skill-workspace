@@ -1,0 +1,14 @@
+.cursor/skills/<skill-name>/
+  SKILL.md
+  scripts/
+    <one script>.py
+  references/
+    <one reference>.md
+  assets/
+    <one asset>.txt
+
+package.json          only when Node dependencies or npm scripts are required
+
+scripts, references, and assets stay one directory below SKILL.md.
+Long templates go in references, not in SKILL.md.
+Write one file at a time and show the change before the next file.

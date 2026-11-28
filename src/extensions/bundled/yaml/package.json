@@ -1,0 +1,29 @@
+{
+  "name": "yaml",
+  "displayName": "YAML",
+  "description": "Keeps YAML labeled in the status bar",
+  "version": "1.0.0",
+  "publisher": "skill-studio",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [],
+  "defaultInstalled": true,
+  "contributes": {
+    "languages": [
+      {
+        "id": "yaml",
+        "aliases": [
+          "YAML"
+        ],
+        "extensions": [
+          ".yaml",
+          ".yml"
+        ]
+      }
+    ]
+  }
+}

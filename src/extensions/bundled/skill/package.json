@@ -1,0 +1,23 @@
+{
+  "name": "skill",
+  "displayName": "Skill Studio",
+  "description": "Batch review before model edits are written",
+  "version": "1.0.0",
+  "publisher": "skill-studio",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "defaultInstalled": true,
+  "contributes": {
+    "commands": [
+      {
+        "command": "skill.review",
+        "title": "Review model edits"
+      }
+    ]
+  }
+}

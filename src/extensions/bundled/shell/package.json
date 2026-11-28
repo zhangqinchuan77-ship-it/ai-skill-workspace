@@ -1,0 +1,49 @@
+{
+  "name": "shell",
+  "displayName": "Shell",
+  "description": "Terminal commands and a shell debugger",
+  "version": "1.0.0",
+  "publisher": "skill-studio",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Debuggers"
+  ],
+  "activationEvents": [],
+  "defaultInstalled": true,
+  "contributes": {
+    "languages": [
+      {
+        "id": "shell",
+        "aliases": [
+          "Shell"
+        ],
+        "extensions": [
+          ".sh",
+          ".bash",
+          ".zsh"
+        ]
+      }
+    ],
+    "debuggers": [
+      {
+        "type": "shell",
+        "label": "Shell",
+        "extensions": [
+          ".sh",
+          ".bash"
+        ]
+      }
+    ],
+    "terminal": {
+      "profiles": [
+        {
+          "id": "shell",
+          "title": "Shell"
+        }
+      ]
+    }
+  }
+}

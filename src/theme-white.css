@@ -1,0 +1,1517 @@
+html[data-studio-theme="white"],
+html[data-studio-theme="white"] body {
+  background: #f6f8fa;
+  color-scheme: light;
+}
+
+.exact.theme-white {
+  color-scheme: light;
+  background: #f6f8fa !important;
+  color: #1f2328 !important;
+  --bg: #f6f8fa;
+  --raise: #ffffff;
+  --panel: #ffffff;
+  --code: #ffffff;
+  --line: #d0d7de;
+  --text: #1f2328;
+  --muted: #656d76;
+}
+
+.exact.theme-white :is(
+  header.topbar,
+  header.topbar.menu-bar,
+  .workspace,
+  .explorer,
+  .editor,
+  .agent,
+  .agent-scroll,
+  .tabs,
+  .code-view,
+  .editor-body,
+  .status-bar,
+  .editor-status,
+  .icon-rail,
+  nav.icon-rail,
+  .side-tabs,
+  .term-panel,
+  .term-tabs,
+  .term-body,
+  .composer,
+  form.composer,
+  section.agent > form.composer,
+  .process-board,
+  .exec-card,
+  .log-card,
+  .preview-card,
+  .bar-menu,
+  .menu-sub,
+  .studio-dialog,
+  .palette-overlay,
+  .palette-backdrop .studio-dialog,
+  .welcome-screen,
+  .shortcut-overlay,
+  .problems-panel,
+  .find-bar,
+  .find-hits,
+  .rail-tools,
+  .log-filter,
+  .model-pop,
+  .model-opts,
+  .context-menu
+) {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.exact.theme-white :is(.explorer, nav.icon-rail, .status-bar, .editor-status, .term-tabs, .side-tabs) {
+  background: #f6f8fa !important;
+}
+
+.exact.theme-white :is(
+  header.topbar .menu-item > button,
+  .tree-file,
+  .tree-dir,
+  .tabs .tab button,
+  .editor-actions button,
+  .editor-bar select,
+  .term-tabs button[role="tab"],
+  .side-tabs [role="tab"].is-active,
+  .term-tab.is-active button[role="tab"],
+  .note-tabs button.is-on,
+  .log-empty-card strong,
+  .pane-head strong,
+  .brand-name,
+  .status-branch,
+  .status-lang,
+  .editor-welcome h2,
+  .editor-welcome,
+  .plan-card header strong,
+  .plan-card .plan-price,
+  .settings-list strong
+) {
+  color: #1f2328 !important;
+}
+
+.exact.theme-white :is(
+  .pane-head,
+  .pane-head strong,
+  .section-label,
+  .section-row,
+  .note-tabs button,
+  .status-bar,
+  .editor-status,
+  .path,
+  .file-crumb,
+  .icon-btn,
+  nav.icon-rail button,
+  .editor-welcome .kicker,
+  .editor-welcome .lede,
+  .editor-welcome-files > p,
+  .plan-card .plan-cycle,
+  .plan-card li,
+  .studio-dialog label,
+  .studio-dialog p,
+  .log-empty-card span
+) {
+  color: #656d76 !important;
+}
+
+.exact.theme-white .side-tabs [role="tab"].is-active,
+.exact.theme-white .term-tab.is-active button[role="tab"],
+.exact.theme-white .note-tabs button.is-on,
+.exact.theme-white nav.icon-rail button:hover,
+.exact.theme-white nav.icon-rail button.is-on,
+.exact.theme-white header.topbar .icon-btn:hover {
+  color: #1f2328 !important;
+}
+
+.exact.theme-white :is(.menu-item > button:hover, .menu-item > button.is-on, .branch-chip:hover, .bar-menu button:hover, .tree-file:hover, .tree-dir:hover, .tab:hover, nav.icon-rail button:hover, header.topbar .icon-btn:hover, .editor-welcome li button:hover) {
+  background: rgba(31, 35, 40, 0.06) !important;
+  color: #1f2328 !important;
+}
+
+.exact.theme-white :is(.sample-tree .tree-file.is-active, .tree .tree-file.is-active, .tabs .tab.is-active, nav.icon-rail button.is-on) {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+  box-shadow: inset 2px 0 0 #1f2328 !important;
+}
+
+.exact.theme-white .editor-body.is-welcome {
+  background:
+    radial-gradient(560px 180px at 50% 22%, rgba(31, 111, 235, 0.12), transparent 72%),
+    #f6f8fa !important;
+}
+
+.exact.theme-white .editor-welcome-actions button,
+.exact.theme-white .plan-card .plan-choose,
+.exact.theme-white .dialog-actions button,
+.exact.theme-white .editor-actions button,
+.exact.theme-white .editor-bar select {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+}
+
+.exact.theme-white .editor-bar .run-button,
+.exact.theme-white form.composer .composer-side .chip {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+}
+
+.exact.theme-white form.composer .composer-side .run-chip,
+.exact.theme-white form.composer .run-chip,
+.exact.theme-white .composer .run-chip,
+.exact.theme-white .editor-bar .run-button {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: none !important;
+}
+
+.exact.theme-white form.composer .composer-side .run-chip:hover,
+.exact.theme-white form.composer .run-chip:hover,
+.exact.theme-white .composer .run-chip:hover,
+.exact.theme-white .editor-bar .run-button:hover {
+  background: #f6f8fa !important;
+  color: #1f2328 !important;
+}
+
+.app.exact:not(.theme-white) form.composer .composer-side .run-chip,
+.app.exact:not(.theme-white) .composer .run-chip,
+.app.exact:not(.theme-white) .editor-bar .run-button,
+.app.exact:not(.theme-white) .run-chip,
+.app.exact:not(.theme-white) .run-caret {
+  background: #161b22 !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+  box-shadow: none !important;
+}
+.app.exact:not(.theme-white) form.composer .composer-side .run-chip:hover,
+.app.exact:not(.theme-white) .composer .run-chip:hover,
+.app.exact:not(.theme-white) .editor-bar .run-button:hover,
+.app.exact:not(.theme-white) .run-chip:hover {
+  background: #21262d !important;
+  color: #e6edf3 !important;
+}
+
+.exact.theme-white .editor-welcome-actions button:first-child:hover,
+.exact.theme-white .plan-card.is-recommended .plan-choose:not(:disabled):hover {
+  background: #32383f !important;
+}
+
+.exact.theme-white .plan-card {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+  box-shadow: none;
+}
+
+.exact.theme-white .plan-card.is-recommended {
+  background: #f3f8ff !important;
+  border-color: #1f6feb !important;
+  box-shadow: inset 0 0 0 1px rgba(31, 111, 235, 0.35);
+}
+
+.exact.theme-white .editor-welcome-billing,
+.exact.theme-white .editor-welcome-files li button {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+}
+
+.exact.theme-white .editor-welcome-billing button {
+  color: #656d76 !important;
+}
+
+.exact.theme-white .editor-welcome li button,
+.exact.theme-white .editor-welcome li button strong {
+  color: #1f2328 !important;
+}
+
+.exact.theme-white .studio-dialog :is(input, select, textarea),
+.exact.theme-white .find-bar input,
+.exact.theme-white .palette-overlay input,
+.exact.theme-white form.composer textarea,
+.exact.theme-white .composer textarea,
+.exact.theme-white .editor-input {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.app.exact.theme-white .studio-dialog .audit-log h3 { color: #1f2328 !important; }
+.exact.theme-white .studio-dialog .dialog-actions {
+  background: #ffffff !important;
+}
+
+.exact.theme-white .folder-browse ul,
+.exact.theme-white .folder-browse li button,
+.exact.theme-white .folder-browse > button {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.exact.theme-white .scm-log li,
+.exact.theme-white .scm-view .scm-log button,
+.exact.theme-white .scm-status,
+.exact.theme-white .scm-diff {
+  color: #1f2328 !important;
+}
+.exact.theme-white .scm-view .scm-log button { background: transparent !important; box-shadow: none !important; }
+.exact.theme-white .scm-view .scm-log button:hover { background: rgba(31, 35, 40, 0.06) !important; }
+.app.exact.theme-white .scm-view .scm-file button,
+.app.exact.theme-white .scm-view .review-file,
+.app.exact.theme-white .scm-view .review-name,
+.app.exact.theme-white .scm-view .review-file header button {
+  background: transparent !important;
+  color: #1f2328 !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .scm-view .review-file {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+}
+.app.exact.theme-white .scm-view .scm-file button:last-child {
+  width: auto !important;
+  background: #ffffff !important;
+  border: 1px solid #d0d7de !important;
+}
+.app.exact.theme-white .scm-view .scm-file.is-on button:first-child { background: rgba(31, 35, 40, 0.06) !important; }
+.app.exact.theme-white .scm-diff,
+.app.exact.theme-white .scm-diff .is-same { color: #1f2328 !important; background: transparent !important; }
+.app.exact.theme-white .scm-diff .is-add { color: #1a7f37 !important; background: rgba(26, 127, 55, 0.08) !important; }
+.app.exact.theme-white .scm-diff .is-del { color: #cf222e !important; background: rgba(207, 34, 46, 0.08) !important; }
+.app.exact.theme-white .scm-diff .is-hunk { color: #656d76 !important; background: transparent !important; }
+.exact.app .scm-view .scm-branch button { font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", system-ui, sans-serif !important; }
+
+.exact.theme-white .ln { color: #8c959f !important; }
+.exact.theme-white .code-text { color: #1f2328; }
+.exact.theme-white header.topbar .avatar {
+  background: #eaeef2 !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.exact.theme-white :is(.explorer-notes, .source-dock, .pane-head) {
+  border-color: #d0d7de !important;
+  background: #f6f8fa !important;
+}
+
+.exact.theme-white .agent-trace,
+.exact.theme-white section.agent .agent-trace article.trace-card {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.exact.theme-white .trace-empty,
+.exact.theme-white .trace-thought,
+.exact.theme-white .trace-explore {
+  color: #656d76 !important;
+}
+
+.exact.theme-white :is(
+  .bar-menu button,
+  .menu-sub button,
+  .menu-recent > span,
+  .tab-add,
+  .status-bar button,
+  .status-branch,
+  .file-crumb button,
+  .file-crumb span:last-child,
+  .palette-close,
+  .add-model,
+  .model-pop button,
+  .mode-pop button,
+  .run-log,
+  .term-body,
+  .term-prompt input,
+  .term-cwd,
+  .log-empty-card strong,
+  .preview-tabs button[aria-selected="true"],
+  header.topbar .brand-name,
+  .chart-node
+) {
+  color: #1f2328 !important;
+}
+
+.exact.theme-white :is(
+  .bar-menu kbd,
+  .menu-sub kbd,
+  .file-crumb,
+  .file-crumb .crumb-sep,
+  .desc-label,
+  .pane-head strong,
+  .model-pop button small,
+  .mode-pop button small
+) {
+  color: #656d76 !important;
+}
+
+.exact.theme-white :is(
+  .file-crumb,
+  .md-preview pre,
+  .csv-table th,
+  .chart-node,
+  .plan-bar,
+  .model-opts .model-conn input,
+  .model-opts .model-conn select,
+  .studio-login input,
+  .studio-login .login-google,
+  .studio-login .login-submit,
+  .studio-login .login-divider span
+) {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+.app.exact.theme-white .studio-login h2 { color: #1f2328 !important; }
+.app.exact.theme-white .studio-login .login-google:hover:not(:disabled),
+.app.exact.theme-white .studio-login .login-submit:hover:not(:disabled) {
+  background: #f6f8fa !important;
+  border-color: #afb8c1 !important;
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .studio-login input::placeholder { color: #656d76 !important; }
+.app.exact.theme-white .studio-login .login-close { color: #656d76 !important; background: transparent !important; }
+.app.exact.theme-white .studio-login .login-close:hover { background: rgba(31, 35, 40, 0.06) !important; color: #1f2328 !important; }
+.app.exact.theme-white .studio-login .login-retry,
+.app.exact.theme-white .studio-login .login-link { color: #0969da !important; }
+.app.exact.theme-white .studio-login .login-divider { color: #656d76 !important; }
+.app.exact.theme-white .studio-login .login-divider::before,
+.app.exact.theme-white .studio-login .login-divider::after { background: #d0d7de !important; }
+.app.exact.theme-white .studio-login .login-divider span { background: #ffffff !important; color: #656d76 !important; }
+.app.exact.theme-white .studio-login .login-verify,
+.app.exact.theme-white .studio-login .login-note {
+  background: #f6f8fa !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .studio-login .login-verify > span,
+.app.exact.theme-white .studio-login .login-note strong { color: #656d76 !important; }
+.app.exact.theme-white .studio-login .login-verify p {
+  color: #656d76 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+.app.exact.theme-white .studio-login .login-verify.is-success p { color: #1a7f37 !important; font-weight: 400 !important; }
+.app.exact.theme-white .studio-login .login-alert {
+  background: rgba(207, 34, 46, 0.08) !important;
+  border-color: rgba(207, 34, 46, 0.35) !important;
+  color: #cf222e !important;
+}
+
+.exact.theme-white .tok-kw,
+.exact.theme-white .code-view.is-yaml .tok-key { color: #8250df !important; }
+.exact.theme-white .tok-str,
+.exact.theme-white .code-view.is-yaml .tok-str { color: #0a3069 !important; }
+.exact.theme-white .tok-cmt { color: #6e7781 !important; }
+.exact.theme-white .tok-fn { color: #953800 !important; }
+.exact.theme-white .tok-num,
+.exact.theme-white .code-view.is-yaml .tok-num { color: #cf222e !important; }
+.exact.theme-white .tok-key { color: #0550ae !important; }
+.exact.theme-white .code-view.is-yaml .tok-bool { color: #cf222e !important; }
+.exact.theme-white .code-line { background-color: transparent; }
+.exact.theme-white .model-pop .model-search,
+.exact.theme-white .model-pop .model-search input {
+  background: #f6f8fa !important;
+  color: #1f2328 !important;
+}
+.exact.theme-white .model-pop .model-search input { background: transparent !important; }
+.exact.theme-white .model-pop .model-search:focus-within {
+  box-shadow: inset 0 0 0 1px #1f2328;
+}
+.exact.theme-white .model-pop .model-auto:hover,
+.exact.theme-white .model-pop .model-row:hover > button[role="option"]:not(.is-on),
+.exact.theme-white .model-pop .add-model:hover {
+  background: rgba(31, 35, 40, 0.06) !important;
+  color: #1f2328 !important;
+}
+.exact.theme-white .model-pop .model-row > button[role="option"].is-on {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+  box-shadow: inset 2px 0 0 #1f2328 !important;
+}
+.exact.theme-white .model-pop .model-row:hover > button[role="option"].is-on {
+  background: rgba(31, 35, 40, 0.12) !important;
+}
+.exact.theme-white .model-pop .model-row .model-edit:hover,
+.exact.theme-white .model-pop .model-row.is-editing .model-edit {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+}
+.exact.theme-white .model-pop .model-row > button[role="option"].is-on .model-mode {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+}
+
+.exact.theme-white nav.icon-rail,
+.exact.theme-white .icon-rail,
+.exact.theme-white section.explorer,
+.exact.theme-white .explorer,
+.exact.theme-white .pane-head,
+.exact.theme-white .tree,
+.exact.theme-white .sample-tree,
+.exact.theme-white .explorer-notes {
+  background: #f6f8fa !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.exact.theme-white nav.icon-rail button,
+.exact.theme-white .icon-rail button {
+  background: transparent !important;
+  color: #656d76 !important;
+  box-shadow: none !important;
+}
+
+.exact.theme-white nav.icon-rail button:hover,
+.exact.theme-white nav.icon-rail .rail-github.is-linked {
+  background: rgba(31, 35, 40, 0.06) !important;
+  color: #1f2328 !important;
+  box-shadow: none !important;
+}
+
+.exact.theme-white .sample-tree .tree-file,
+.exact.theme-white .sample-tree .tree-dir,
+.exact.theme-white .tree .tree-file,
+.exact.theme-white .tree .tree-dir,
+.exact.theme-white .tree-file,
+.exact.theme-white .tree-dir {
+  background: transparent !important;
+  color: #1f2328 !important;
+  box-shadow: none !important;
+}
+
+.exact.theme-white .sample-tree .tree-file:hover,
+.exact.theme-white .sample-tree .tree-dir:hover,
+.exact.theme-white .tree .tree-file:hover,
+.exact.theme-white .tree .tree-dir:hover {
+  background: rgba(31, 35, 40, 0.06) !important;
+  color: #1f2328 !important;
+}
+
+.exact.theme-white .sample-tree .tree-file.is-active,
+.exact.theme-white .tree .tree-file.is-active,
+.exact.theme-white .sample-tree .tree-dir.is-active,
+.exact.theme-white .tree .tree-dir.is-active,
+.exact.theme-white .tree-dir.is-active,
+.exact.theme-white .tree-dir.is-project.is-active {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+  box-shadow: inset 2px 0 0 #1f2328 !important;
+}
+
+.exact.theme-white .sample-tree .tree-dir.is-project {
+  color: #1f2328 !important;
+}
+
+.exact.theme-white .rail-view,
+.exact.theme-white .rail-view input,
+.exact.theme-white .rail-view button,
+.exact.theme-white .rail-view li button,
+.exact.theme-white .scm-remote input,
+.exact.theme-white .scm-actions button,
+.exact.theme-white .context-menu,
+.exact.theme-white .context-menu.tree-menu,
+.exact.theme-white .context-menu.rail-menu,
+.exact.theme-white .rail-tools {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+  box-shadow: 0 8px 24px rgba(31, 35, 40, 0.12) !important;
+}
+
+.exact.theme-white nav.icon-rail .rail-tools button,
+.exact.theme-white .rail-view button,
+.exact.theme-white .rail-view li button,
+.exact.theme-white .context-menu button,
+.exact.theme-white .context-menu.tree-menu button,
+.exact.theme-white .rail-tools button {
+  background: transparent !important;
+  color: #1f2328 !important;
+  box-shadow: none !important;
+}
+
+.exact.theme-white .context-menu kbd,
+.exact.theme-white .rail-view em,
+.exact.theme-white .rail-view > p,
+.exact.theme-white .scm-view > p {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white .context-menu hr,
+.app.exact.theme-white .context-menu.tree-menu hr,
+.app.exact.theme-white .context-menu.rail-menu hr,
+.app.exact.theme-white .bar-menu hr {
+  display: block !important;
+  height: 0 !important;
+  margin: 3px 8px !important;
+  border: 0 !important;
+  border-top: 1px solid #d0d7de !important;
+  background: transparent !important;
+}
+
+.app.exact.theme-white .context-menu,
+.app.exact.theme-white .context-menu.tree-menu,
+.app.exact.theme-white .context-menu.rail-menu {
+  max-height: calc(100vh - 16px) !important;
+  overflow: auto !important;
+  background: #ffffff !important;
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white .context-menu button,
+.app.exact.theme-white .context-menu button span,
+.app.exact.theme-white .context-menu button kbd,
+.app.exact.theme-white .context-menu .menu-ico,
+.app.exact.theme-white .context-menu button:disabled,
+.app.exact.theme-white .context-menu button:disabled span,
+.app.exact.theme-white .context-menu button:disabled kbd,
+.app.exact.theme-white .context-menu button:disabled .menu-ico {
+  opacity: 1 !important;
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white .context-menu button:disabled,
+.app.exact.theme-white .context-menu button:disabled span,
+.app.exact.theme-white .context-menu button:disabled kbd,
+.app.exact.theme-white .context-menu button:disabled .menu-ico {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white nav.icon-rail button.is-on,
+.app.exact.theme-white nav.icon-rail .rail-github.is-on,
+.app.exact.theme-white nav.icon-rail .rail-end.is-on {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+  box-shadow: inset 0 0 0 1px rgba(31, 35, 40, 0.16) !important;
+}
+
+.app.exact.theme-white header.topbar {
+  border-bottom: 1px solid #d0d7de !important;
+}
+
+.app.exact.theme-white .pane-head {
+  border-bottom: 1px solid #d0d7de !important;
+}
+
+.app.exact.theme-white .bar-menu,
+.app.exact.theme-white .context-menu,
+.app.exact.theme-white .context-menu.tree-menu,
+.app.exact.theme-white .context-menu.rail-menu,
+.app.exact.theme-white .rail-tools,
+.app.exact.theme-white .model-pop {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+  border-radius: 14px !important;
+  box-shadow: 0 16px 40px rgba(31, 35, 40, 0.16) !important;
+}
+
+.app.exact.theme-white .bar-menu button:hover,
+.app.exact.theme-white .menu-sub button:hover,
+.app.exact.theme-white .context-menu button:hover,
+.app.exact.theme-white .context-menu.tree-menu button:hover,
+.app.exact.theme-white .rail-tools button:hover {
+  background: rgba(31, 35, 40, 0.06) !important;
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white .editor-welcome-actions button:first-child,
+.app.exact.theme-white .editor-welcome-billing button[aria-pressed="true"],
+.app.exact.theme-white .plan-card.is-recommended .plan-choose:not(:disabled),
+.app.exact.theme-white .dialog-actions button[type="submit"] {
+  background: #1f2328 !important;
+  color: #ffffff !important;
+  border-color: #1f2328 !important;
+}
+
+.app.exact.theme-white .editor-welcome-actions button:first-child:hover,
+.app.exact.theme-white .plan-card.is-recommended .plan-choose:not(:disabled):hover,
+.app.exact.theme-white .dialog-actions button[type="submit"]:hover {
+  background: #32383f !important;
+  color: #ffffff !important;
+}
+
+.app.exact.theme-white .py-menu,
+.app.exact.theme-white header.topbar .account-menu,
+.app.exact.theme-white .complete-pop,
+.app.exact.theme-white .flow-pop,
+.app.exact.theme-white .modal-card,
+.app.exact.theme-white .log-filter,
+.app.exact.theme-white .find-hits,
+.app.exact.theme-white .conda-list {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: 0 16px 40px rgba(31, 35, 40, 0.16) !important;
+}
+
+.app.exact.theme-white .py-menu button,
+.app.exact.theme-white .py-menu button[role="menuitemradio"],
+.app.exact.theme-white header.topbar .account-menu button,
+.app.exact.theme-white header.topbar .account-menu p,
+.app.exact.theme-white .complete-pop button,
+.app.exact.theme-white .complete-pop strong,
+.app.exact.theme-white .log-filter button,
+.app.exact.theme-white .find-hits button,
+.app.exact.theme-white .suggest-list button,
+.app.exact.theme-white .debug-stack button,
+.app.exact.theme-white .conda-list .conda-env,
+.app.exact.theme-white .py-choices button,
+.app.exact.theme-white .pkg-choices button {
+  background: transparent !important;
+  color: #1f2328 !important;
+  box-shadow: none !important;
+}
+
+.app.exact.theme-white .py-menu button span,
+.app.exact.theme-white .py-menu button[role="menuitemradio"] span,
+.app.exact.theme-white .complete-pop em,
+.app.exact.theme-white .complete-pop small,
+.app.exact.theme-white .complete-pop .complete-sign,
+.app.exact.theme-white .find-hits small,
+.app.exact.theme-white .conda-list .conda-env span {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white .py-menu button:hover,
+.app.exact.theme-white .py-menu button.is-on,
+.app.exact.theme-white header.topbar .account-menu button:hover,
+.app.exact.theme-white .complete-pop button:hover,
+.app.exact.theme-white .complete-pop button.is-on,
+.app.exact.theme-white .log-filter button:hover,
+.app.exact.theme-white .find-hits button:hover,
+.app.exact.theme-white .suggest-list button:hover,
+.app.exact.theme-white .conda-list .conda-env:hover,
+.app.exact.theme-white .conda-list .conda-env.is-on,
+.app.exact.theme-white .py-choices button.is-on,
+.app.exact.theme-white .pkg-choices button.is-on {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+  box-shadow: inset 2px 0 0 #1f2328 !important;
+}
+
+.app.exact.theme-white .py-menu button:hover span,
+.app.exact.theme-white .py-menu button.is-on span {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white .exec-card h3,
+.app.exact.theme-white .log-card header,
+.app.exact.theme-white .log-card header span {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white .exec-card p,
+.app.exact.theme-white .run-status,
+.app.exact.theme-white .run-status b,
+.app.exact.theme-white .run-status span,
+.app.exact.theme-white .run-status em,
+.app.exact.theme-white .sum-note {
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white .run-status .sum-ok,
+.app.exact.theme-white .run-status .sum-check {
+  color: #1a7f37 !important;
+  background: transparent !important;
+}
+
+.app.exact.theme-white .run-status .sum-ok::before,
+.app.exact.theme-white .run-status .sum-check::before {
+  background: #1f2328 !important;
+}
+
+.app.exact.theme-white .run-status .sum-bad { color: #cf222e !important; }
+.app.exact.theme-white .run-status .sum-mod { color: #9a6700 !important; }
+
+html[data-studio-theme="dark"],
+html[data-studio-theme="dark"] body {
+  background: #0d1117;
+  color: #e6edf3;
+  color-scheme: dark;
+}
+
+.app.exact:not(.theme-white) {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --raise: #161b22;
+  --panel: #161b22;
+  --code: #0d1117;
+  --line: #30363d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+}
+
+.app.exact:not(.theme-white) nav.icon-rail,
+.app.exact:not(.theme-white) section.explorer,
+.app.exact:not(.theme-white) .explorer,
+.app.exact:not(.theme-white) .pane-head,
+.app.exact:not(.theme-white) .tree,
+.app.exact:not(.theme-white) .sample-tree {
+  background: #0d1117 !important;
+  color: #e6edf3 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.app.exact:not(.theme-white) nav.icon-rail button {
+  color: #8b949e !important;
+}
+
+.app.exact:not(.theme-white) nav.icon-rail button.is-on,
+.app.exact:not(.theme-white) nav.icon-rail .rail-github.is-on,
+.app.exact:not(.theme-white) nav.icon-rail .rail-end.is-on {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #f0f6fc !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16) !important;
+}
+
+.app.exact:not(.theme-white) .tree-file,
+.app.exact:not(.theme-white) .tree-dir,
+.app.exact:not(.theme-white) .sample-tree .tree-file,
+.app.exact:not(.theme-white) .sample-tree .tree-dir {
+  color: #e6edf3 !important;
+}
+
+.app.exact:not(.theme-white) .tree-file.is-active,
+.app.exact:not(.theme-white) .tree-dir.is-active,
+.app.exact:not(.theme-white) .sample-tree .tree-file.is-active,
+.app.exact:not(.theme-white) .sample-tree .tree-dir.is-active {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #f0f6fc !important;
+  box-shadow: inset 2px 0 0 #f0f6fc !important;
+}
+
+.app.exact:not(.theme-white) .context-menu,
+.app.exact:not(.theme-white) .context-menu.tree-menu,
+.app.exact:not(.theme-white) .context-menu.rail-menu,
+.app.exact:not(.theme-white) .rail-tools,
+.app.exact:not(.theme-white) .bar-menu {
+  background: #161b22 !important;
+  color: #e6edf3 !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.app.exact:not(.theme-white) .context-menu.term-context {
+  border: 0 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42) !important;
+}
+.app.exact:not(.theme-white) .context-menu.term-context button:hover:not(:disabled),
+.app.exact:not(.theme-white) .context-menu.term-context button:focus-visible:not(:disabled),
+.app.exact:not(.theme-white) .context-menu.term-context button:active:not(:disabled) {
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.app.exact:not(.theme-white) .context-menu button,
+.app.exact:not(.theme-white) .context-menu button span,
+.app.exact:not(.theme-white) .context-menu .menu-ico,
+.app.exact:not(.theme-white) nav.icon-rail .rail-tools button,
+.app.exact:not(.theme-white) .bar-menu button {
+  color: #e6edf3 !important;
+  opacity: 1 !important;
+}
+
+.app.exact:not(.theme-white) .context-menu button:disabled,
+.app.exact:not(.theme-white) .context-menu button:disabled span,
+.app.exact:not(.theme-white) .context-menu button:disabled kbd,
+.app.exact:not(.theme-white) .context-menu button:disabled .menu-ico {
+  color: #8b949e !important;
+  opacity: 1 !important;
+}
+
+.app.exact:not(.theme-white) .context-menu kbd,
+.app.exact:not(.theme-white) .bar-menu kbd {
+  color: #8b949e !important;
+}
+
+.exact.app,
+.exact.app button,
+.exact.app input,
+.exact.app select,
+.exact.app textarea,
+.exact.app .studio-dialog,
+.exact.app .modal-card {
+  font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", system-ui, sans-serif !important;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "cv11" 1, "ss01" 1;
+}
+
+.exact.app .code-view,
+.exact.app .code-line,
+.exact.app .code-text,
+.exact.app .ln,
+.exact.app .term-body,
+.exact.app .term-prompt,
+.exact.app .minimap,
+.exact.app kbd,
+.exact.app .expect-code,
+.exact.app .debug-pane pre,
+.exact.app .scm-log,
+.exact.app .scm-log button,
+.exact.app .scm-status,
+.exact.app .scm-diff,
+.exact.app .path,
+.exact.app .file-crumb,
+.exact.app .run-log {
+  font-family: "JetBrains Mono", ui-monospace, monospace !important;
+  font-feature-settings: "calt" 0, "liga" 0, "zero" 1;
+  font-variant-ligatures: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.app.exact .tree-file,
+.app.exact .tree-dir,
+.app.exact header.topbar .menu-item > button,
+.app.exact .editor-actions button:not(.run-button),
+.app.exact .tabs .tab button,
+.app.exact .term-tabs button[role="tab"],
+.app.exact .bar-menu button,
+.app.exact .context-menu button,
+.app.exact .py-menu button,
+.app.exact .status-bar,
+.app.exact .status-bar button,
+.app.exact .editor-status {
+  font-weight: 500 !important;
+  letter-spacing: -0.011em !important;
+}
+
+.app.exact .status-bar,
+.app.exact .status-bar button,
+.app.exact .editor-status,
+.app.exact .desc-count,
+.app.exact .plan-card .plan-price {
+  font-variant-numeric: tabular-nums;
+}
+
+.app.exact .pane-head,
+.app.exact .pane-head strong,
+.app.exact .section-label,
+.app.exact .exec-card h3,
+.app.exact .log-card > header,
+.app.exact .desc-label {
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+}
+
+.app.exact .pane-head.is-panel strong {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+  text-transform: none !important;
+  line-height: 1.3 !important;
+}
+
+.app.exact .skill-details-title {
+  flex: 0 0 40px;
+  height: 40px !important;
+}
+
+.app.exact .side-tabs {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  flex: 0 0 36px;
+  align-items: stretch;
+  height: 36px !important;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 12px 0 0 !important;
+  gap: 0 !important;
+}
+
+.app.exact .side-tabs [role="tab"] {
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  height: 36px !important;
+  margin: 0;
+  padding: 0 4px !important;
+  gap: 4px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.011em !important;
+  text-transform: none !important;
+}
+
+.app.exact .side-tabs [role="tab"].is-active {
+  font-weight: 500 !important;
+}
+
+.app.exact .rail-view.github-connect button[type="submit"] {
+  background: #f0f6fc !important;
+  color: #0d1117 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+}
+
+.app.exact.theme-white .pane-head.is-panel strong { color: #1f2328 !important; }
+
+.app.exact.theme-white .rail-view.github-connect .github-form {
+  background: #f6f8fa !important;
+  border-color: #d0d7de !important;
+  box-shadow: none !important;
+}
+
+.app.exact.theme-white .rail-view.github-connect label,
+.app.exact.theme-white .rail-view.github-connect .muted { color: #656d76 !important; }
+
+.app.exact.theme-white .rail-view.github-connect input,
+.app.exact.theme-white .rail-view.github-connect select {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+  box-shadow: none !important;
+}
+
+.app.exact.theme-white .rail-view.github-connect input::placeholder { color: #656d76 !important; }
+
+.app.exact.theme-white .rail-view.github-connect button[type="submit"] {
+  background: #1f2328 !important;
+  color: #ffffff !important;
+  border-color: #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .preview-card .preview-tabs { border-bottom-color: #d0d7de !important; }
+
+.app.exact.theme-white section.agent .preview-card .preview-tabs button[aria-selected="true"] {
+  box-shadow: inset 0 -2px 0 #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .preview-card code.is-path { color: #1f2328 !important; }
+
+.app.exact.theme-white section.agent .preview-card li::marker { color: #656d76 !important; }
+
+.app.exact header.topbar .brand-name,
+.app.exact .editor-welcome h2,
+.app.exact .plan-card header strong,
+.app.exact .studio-dialog h2 {
+  font-weight: 600 !important;
+  letter-spacing: -0.03em !important;
+}
+
+.app.exact .editor-welcome h2 { letter-spacing: -0.04em !important; }
+.app.exact .plan-card .plan-price { letter-spacing: -0.045em !important; }
+
+.app.exact form.composer .composer-side .run-chip,
+.app.exact .composer .run-chip,
+.app.exact .editor-bar .run-button {
+  font-weight: 600 !important;
+  letter-spacing: -0.011em !important;
+}
+
+.app.exact button,
+.app.exact .tree-file,
+.app.exact .tree-dir,
+.app.exact .tabs .tab,
+.app.exact select,
+.app.exact .chip,
+.app.exact .run-chip {
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, box-shadow 140ms ease, opacity 140ms ease;
+}
+
+.app.exact button:active:not(:disabled) { opacity: 0.84; }
+
+.app.exact:not(.theme-white) .menu-item > button:active,
+.app.exact:not(.theme-white) .bar-menu button:active:not(:disabled),
+.app.exact:not(.theme-white) .tree-file:active,
+.app.exact:not(.theme-white) .tree-dir:active,
+.app.exact:not(.theme-white) .context-menu button:active:not(:disabled),
+.app.exact:not(.theme-white) .tabs .tab button:active {
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+.app.exact.theme-white .menu-item > button:active,
+.app.exact.theme-white .bar-menu button:active:not(:disabled),
+.app.exact.theme-white .tree-file:active,
+.app.exact.theme-white .tree-dir:active,
+.app.exact.theme-white .context-menu button:active:not(:disabled),
+.app.exact.theme-white .tabs .tab button:active {
+  background: rgba(31, 35, 40, 0.1) !important;
+  color: #1f2328 !important;
+}
+
+.app.exact :focus-visible {
+  outline: 2px solid rgba(31, 111, 235, 0.72);
+  outline-offset: 1px;
+}
+
+.app.exact.theme-white :focus-visible {
+  outline-color: rgba(31, 35, 40, 0.55);
+}
+
+.app.exact:not(.theme-white) .editor-body.is-welcome {
+  background:
+    radial-gradient(520px 160px at 50% 18%, rgba(31, 111, 235, 0.12), transparent 70%),
+    #0d1117 !important;
+}
+
+.app.exact.theme-white .editor-body.is-welcome {
+  background:
+    radial-gradient(520px 160px at 50% 18%, rgba(31, 111, 235, 0.1), transparent 70%),
+    #f6f8fa !important;
+}
+
+.app.exact.theme-white .tabs {
+  background: #f6f8fa !important;
+  border-bottom-color: #d0d7de !important;
+}
+
+.app.exact.theme-white .tabs .tab.is-active {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  box-shadow: inset 0 -2px 0 #1f2328 !important;
+}
+
+.app.exact.theme-white .tabs .tab.is-active button,
+.app.exact.theme-white .tab-close {
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white form.composer textarea,
+.app.exact.theme-white .composer textarea,
+.app.exact.theme-white .prompt-box textarea {
+  background: #f6f8fa !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.app.exact.theme-white .code-line.is-current,
+.app.exact.theme-white .minimap span.is-current {
+  background: rgba(31, 35, 40, 0.06) !important;
+}
+
+.app.exact.theme-white .code-line.is-add .code-text,
+.app.exact.theme-white .diff-line.is-add { color: #1a7f37 !important; }
+
+.app.exact.theme-white .code-line.is-del .code-text,
+.app.exact.theme-white .diff-line.is-del { color: #cf222e !important; }
+
+.app.exact.theme-white .code-line.is-change .code-text { color: #9a6700 !important; }
+
+.app.exact.theme-white .live-result {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+.app.exact.theme-white .live-result header strong { color: #1f2328; }
+.app.exact.theme-white .live-result[data-ok="false"] .expect-code { color: #cf222e; }
+
+.app.exact.theme-white section.agent .preview-panel,
+.app.exact.theme-white section.agent .studio-chart,
+.app.exact.theme-white section.agent .preview-card,
+.app.exact.theme-white .explorer-notes,
+.app.exact.theme-white .note-tabs,
+.app.exact.theme-white .note-marks,
+.app.exact.theme-white .note-empty {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.app.exact.theme-white .explorer-notes,
+.app.exact.theme-white .note-tabs {
+  background: #f6f8fa !important;
+}
+
+.app.exact.theme-white section.agent .preview-card h3,
+.app.exact.theme-white section.agent .preview-card p,
+.app.exact.theme-white section.agent .preview-card li,
+.app.exact.theme-white section.agent .preview-card li button,
+.app.exact.theme-white section.agent .preview-card p.meta b,
+.app.exact.theme-white section.agent .preview-test,
+.app.exact.theme-white section.agent .chart-node,
+.app.exact.theme-white section.agent .chart-stat em,
+.app.exact.theme-white .note-list button,
+.app.exact.theme-white .note-empty strong,
+.app.exact.theme-white .note-tabs button.is-on,
+.app.exact.theme-white .side-tabs [role="tab"].is-active,
+.app.exact.theme-white .preview-tabs button[aria-selected="true"] {
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .preview-card p.meta span,
+.app.exact.theme-white section.agent .preview-card p.step-detail,
+.app.exact.theme-white section.agent .expect-code,
+.app.exact.theme-white .note-empty,
+.app.exact.theme-white .note-empty span,
+.app.exact.theme-white .note-tabs button,
+.app.exact.theme-white .note-list small,
+.app.exact.theme-white section.agent .studio-chart .preview-tabs button {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white section.agent .preview-tabs button[aria-selected="true"],
+.app.exact.theme-white section.agent .studio-chart .preview-tabs button[aria-selected="true"] {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+  box-shadow: inset 0 -2px 0 #1f2328 !important;
+}
+
+.app.exact.theme-white .side-tabs [role="tab"].is-active,
+.app.exact.theme-white .note-tabs button.is-on {
+  box-shadow: inset 0 -2px 0 #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .chart-node {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+}
+
+.app.exact.theme-white section.agent .chart-node:hover,
+.app.exact.theme-white section.agent .preview-card li button:hover,
+.app.exact.theme-white .note-list button:hover {
+  background: rgba(31, 35, 40, 0.06) !important;
+  color: #1f2328 !important;
+  border-color: #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .chart-stat i {
+  background: rgba(31, 35, 40, 0.08) !important;
+}
+
+.app.exact.theme-white section.agent .chart-stat b {
+  background: #1f2328 !important;
+}
+
+.app.exact.theme-white .studio-chart rect {
+  fill: #ffffff !important;
+  stroke: #d0d7de !important;
+}
+
+.app.exact.theme-white .studio-chart text {
+  fill: #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .expect-tables td {
+  color: #1f2328 !important;
+  background: #f6f8fa !important;
+  border-color: #d0d7de !important;
+}
+
+.app.exact.theme-white section.agent .expect-tables .is-changed {
+  background: rgba(154, 103, 0, 0.16) !important;
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white section.agent .expect-tables span {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white section.agent .preview-test,
+.app.exact.theme-white .note-marks > button {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+}
+
+.app.exact.theme-white .note-marks > button:disabled {
+  color: #656d76 !important;
+  opacity: 1 !important;
+}
+
+.app.exact.theme-white .palette-overlay,
+.app.exact.theme-white .palette-overlay ul,
+.app.exact.theme-white .palette-overlay li,
+.app.exact.theme-white .palette-overlay li button,
+.app.exact.theme-white .palette-overlay .palette-close {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+
+.app.exact.theme-white .palette-overlay li button em,
+.app.exact.theme-white .palette-overlay kbd {
+  color: #656d76 !important;
+}
+
+.app.exact.theme-white .palette-overlay li button:hover,
+.app.exact.theme-white .palette-overlay li button.is-on {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+}
+
+.app.exact.theme-white .palette-overlay .palette-close {
+  background: transparent !important;
+}
+
+.app.exact.theme-white .palette-overlay .palette-close:hover {
+  background: rgba(31, 35, 40, 0.06) !important;
+}
+
+.app.exact.theme-white .rail-view.search-results input {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .rail-view.search-results input::placeholder { color: #656d76 !important; }
+.app.exact.theme-white .rail-view.search-results .search-hit,
+.app.exact.theme-white .rail-view.search-results .search-path,
+.app.exact.theme-white .rail-view.search-results .search-path strong {
+  color: #1f2328 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .rail-view.search-results .search-path em,
+.app.exact.theme-white .rail-view.search-results .search-hit small {
+  color: #656d76 !important;
+}
+.app.exact.theme-white .rail-view.search-results .search-hit:hover {
+  background: rgba(31, 35, 40, 0.06) !important;
+}
+
+.app.exact.theme-white .rail-view.ext-market h4,
+.app.exact.theme-white .rail-view.ext-market .muted,
+.app.exact.theme-white .rail-view.ext-market .ext-copy em,
+.app.exact.theme-white .rail-view.ext-market .ext-copy small {
+  color: #656d76 !important;
+}
+.app.exact.theme-white .rail-view.ext-market input {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .rail-view.ext-market input::placeholder { color: #656d76 !important; }
+.app.exact.theme-white .rail-view.ext-market .ext-copy strong { color: #1f2328 !important; }
+.app.exact.theme-white .rail-view.ext-market .ext-icon.is-fallback { color: #656d76 !important; }
+.app.exact.theme-white .rail-view.ext-market .ext-actions .ext-mark.is-fallback { color: #656d76 !important; }
+.app.exact.theme-white .rail-view.ext-market li.ext-row { border-bottom-color: #d0d7de !important; }
+.app.exact.theme-white .rail-view.ext-market li button {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .rail-view.ext-market li button:hover { background: rgba(31, 35, 40, 0.06) !important; }
+
+.app.exact nav.icon-rail .rail-tools {
+  width: max-content;
+  min-width: 228px;
+  max-width: min(320px, calc(100vw - 24px));
+  overflow: visible;
+}
+.app.exact nav.icon-rail .rail-tools button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: auto;
+  min-height: 32px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.app.exact .preview-card b.is-path,
+.app.exact .preview-card .is-path,
+.app.exact .preview-card .file-link,
+.app.exact .expect-code,
+.app.exact .code-text,
+.app.exact .code-view,
+.app.exact .term-body {
+  font-variant-ligatures: none !important;
+  font-feature-settings: "calt" 0, "liga" 0, "dlig" 0, "zero" 0 !important;
+}
+
+.app.exact.theme-white .debug-pane h4,
+.app.exact.theme-white .task-row small,
+.app.exact.theme-white .debug-watch em { color: #656d76 !important; }
+.app.exact.theme-white .debug-watch-form input {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border-color: #d0d7de !important;
+}
+.app.exact.theme-white .code-line.is-problem { background: rgba(207, 34, 46, 0.08) !important; }
+.app.exact.theme-white .hover-tip,
+.app.exact.theme-white .ext-page-view {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+  box-shadow: 0 16px 40px rgba(31, 35, 40, 0.16) !important;
+}
+.app.exact.theme-white .hover-tip strong,
+.app.exact.theme-white .ext-page-view strong { color: #1f2328 !important; }
+.app.exact.theme-white .hover-tip em,
+.app.exact.theme-white .ext-page-view em,
+.app.exact.theme-white .ext-page-view p { color: #656d76 !important; }
+.app.exact.theme-white .plugin-stage,
+.app.exact.theme-white .plugin-frame-host {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .plugin-stage p { color: #656d76 !important; }
+.app.exact.theme-white .plugin-tree button,
+.app.exact.theme-white .plugin-tree span { color: #1f2328 !important; background: transparent !important; }
+.app.exact.theme-white .plugin-tree button:hover { background: rgba(31, 35, 40, 0.06) !important; }
+.app.exact.theme-white .plugin-dock,
+.app.exact.theme-white .plugin-editor {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .plugin-dock strong,
+.app.exact.theme-white .plugin-editor strong { color: #1f2328 !important; }
+.app.exact.theme-white .plugin-dock em,
+.app.exact.theme-white .plugin-editor em { color: #656d76 !important; }
+.app.exact.theme-white .plugin-dock button,
+.app.exact.theme-white .plugin-editor button {
+  background: #ffffff !important;
+  color: #1f2328 !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .task-row strong,
+.app.exact.theme-white .debug-watch span { color: #1f2328 !important; }
+
+.app.exact.theme-white .term-fold,
+.app.exact.theme-white .term-tools > button {
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .term-tools > button:hover:not(:disabled) {
+  background: rgba(31, 35, 40, 0.06) !important;
+}
+.app.exact.theme-white .term-menu {
+  background: #ffffff !important;
+  border-color: #d0d7de !important;
+}
+.app.exact.theme-white .term-menu button {
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .term-prompt input {
+  caret-color: #1f2328;
+  color: #1f2328 !important;
+  -webkit-text-fill-color: #1f2328;
+}
+.app.exact.theme-white .context-menu.term-context {
+  border: 0 !important;
+  box-shadow: 0 12px 32px rgba(31, 35, 40, 0.16) !important;
+}
+.app.exact.theme-white .context-menu.term-context button,
+.app.exact.theme-white .context-menu.term-context button:hover,
+.app.exact.theme-white .context-menu.term-context button:focus,
+.app.exact.theme-white .context-menu.term-context button:focus-visible,
+.app.exact.theme-white .context-menu.term-context button:active {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white .context-menu.term-context button:hover:not(:disabled),
+.app.exact.theme-white .context-menu.term-context button:focus-visible:not(:disabled) {
+  background: rgba(31, 35, 40, 0.08) !important;
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .prompt-box .desc-label,
+.app.exact.theme-white .prompt-box .desc-count {
+  color: #656d76 !important;
+}
+.app.exact.theme-white form.composer .request-frame {
+  background: #ffffff !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white form.composer .request-frame:focus-within {
+  border-color: #1f2328 !important;
+  box-shadow: 0 0 0 3px rgba(31, 35, 40, 0.12) !important;
+}
+.app.exact.theme-white form.composer textarea#request,
+.app.exact.theme-white form.composer .request-frame textarea#request {
+  background: transparent !important;
+  color: #1f2328 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.app.exact.theme-white form.composer textarea#request::placeholder {
+  color: #656d76 !important;
+}
+.app.exact.theme-white form.composer textarea#request:focus,
+.app.exact.theme-white form.composer .request-frame textarea#request:focus {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.exact.theme-white .editor-pane { background: #ffffff; }
+.exact.theme-white .edit-highlight { color: #1f2328; }
+.exact.theme-white .editor-edit .editor-input {
+  background: transparent !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  caret-color: #1f2328;
+}
+.exact.theme-white .edit-highlight .tok-kw { color: #8250df; }
+.exact.theme-white .edit-highlight .tok-fn { color: #953800; }
+.exact.theme-white .edit-highlight .tok-str { color: #0a3069; }
+.exact.theme-white .edit-highlight .tok-num,
+.exact.theme-white .edit-highlight .tok-bool { color: #cf222e; }
+.exact.theme-white .edit-highlight .tok-cmt,
+.exact.theme-white .edit-highlight .tok-punct { color: #6e7781; }
+.exact.theme-white .edit-highlight .tok-key { color: #0550ae; }
+.exact.theme-white .code-view .tok-punct { color: #6e7781; }
+.app.exact.theme-white .live-result .md-preview,
+.app.exact.theme-white .live-result .md-preview h1,
+.app.exact.theme-white .live-result .md-preview h2,
+.app.exact.theme-white .live-result .md-preview h3,
+.app.exact.theme-white .live-result .md-preview p,
+.app.exact.theme-white .live-result .md-preview li {
+  color: #1f2328 !important;
+}
+.app.exact.theme-white .live-result .md-preview li::marker { color: #656d76; }
+.app.exact.theme-white .live-result .md-preview code {
+  background: #ddf4ff !important;
+  color: #0550ae !important;
+}
+.app.exact.theme-white .live-result header span { color: #656d76 !important; }
+.app.exact.theme-white form.composer .mode-pop {
+  background: #ffffff !important;
+  border: 1px solid #d0d7de !important;
+  box-shadow: 0 12px 28px rgba(31, 35, 40, 0.16) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.app.exact.theme-white form.composer .mode-pop button,
+.app.exact.theme-white form.composer .mode-pop button strong {
+  color: #1f2328 !important;
+}
+.app.exact.theme-white form.composer .mode-pop button small {
+  color: #656d76 !important;
+}
+.app.exact.theme-white form.composer .mode-pop button.is-on {
+  background: rgba(31, 35, 40, 0.06) !important;
+}
+.app.exact.theme-white form.composer .mode-pop button:hover,
+.app.exact.theme-white form.composer .mode-pop button:hover:not(.is-on) {
+  background: #f6f8fa !important;
+  color: #1f2328 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app.exact button,
+  .app.exact .tree-file,
+  .app.exact .tree-dir,
+  .app.exact .tabs .tab,
+  .app.exact select,
+  .app.exact .chip,
+  .app.exact .run-chip {
+    transition: none !important;
+  }
+}

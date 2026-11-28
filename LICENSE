@@ -1,0 +1,64 @@
+Skill Studio Source-Available License
+
+Copyright (c) 2026 WealthGuide
+
+This is a source-available license. It is not an Open Source Initiative
+approved open source license, because the Price Definition may not be modified.
+
+The English text controls. A Chinese summary follows it.
+
+1. Grant
+
+You may use, copy, and distribute this software, in source or binary form,
+under the conditions in this license.
+
+2. Modifications
+
+You may modify the software, except for the Price Definition. A modified copy
+must keep this license and must not be presented as an official WealthGuide
+or Skill Studio release.
+
+3. Price Definition
+
+The Price Definition is the `STUDIO_PLANS` catalog in `src/App.jsx` and any
+copy of these commercial terms:
+
+- Free: 0 USD per month, 0 USD per year
+- Basic: 6 USD per month, 60 USD per year
+- Pro: 15 USD per month, 150 USD per year
+- Max: 29 USD per month, 290 USD per year
+
+Yearly billing is priced as 10 months.
+
+In any copy or derivative you distribute, you may not change, remove, replace,
+or circumvent these amounts, the monthly and yearly periods, or the rule that
+yearly billing is priced as 10 months. A translation must state the same
+amounts and the same periods.
+
+4. Names
+
+"Skill Studio" and "WealthGuide" are not licensed as trademarks.
+
+5. Third-party code
+
+React, Vite, sql.js, and other dependencies remain under their own licenses.
+This file does not change those licenses.
+
+6. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+中文摘要（以英文正文为准）
+
+可以查看、运行和分发本软件。除价格定义外，可以修改代码。价格定义不得修改：
+Free 每月 0 美元、每年 0 美元；Basic 每月 6 美元、每年 60 美元；Pro 每月 15 美元、
+每年 150 美元；Max 每月 29 美元、每年 290 美元。年付按 10 个月计。
+React、Vite、sql.js 等依赖仍使用它们自己的许可。

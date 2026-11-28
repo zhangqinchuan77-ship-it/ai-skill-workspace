@@ -1,0 +1,80 @@
+{
+  "name": "wealthguide-skill-workspace",
+  "displayName": "WealthGuide Skill Workspace",
+  "description": "Local IDE for Agent Skills. Editor, terminal, debug, and Git stay on this computer. Account and catalog stay on invest-pro.ai.",
+  "version": "0.1.12",
+  "publisher": "wealthguide",
+  "license": "LicenseRef-Skill-Studio-Source-Available",
+  "homepage": "https://www.invest-pro.ai",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onCommand:skillStudio.open", "onCommand:skillStudio.newSkill", "onView:skillStudio.launcher"],
+  "main": "./dist/extension.js",
+  "scripts": {
+    "build": "esbuild extension.mjs --bundle --platform=node --format=cjs --outfile=dist/extension.js --external:vscode"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "skillStudio.open",
+        "title": "WealthGuide Skill Workspace: Open"
+      },
+      {
+        "command": "skillStudio.newSkill",
+        "title": "WealthGuide Skill Workspace: New Skill"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "skillStudio.open",
+        "key": "ctrl+shift+alt+s",
+        "mac": "cmd+shift+alt+s"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "skill-studio",
+          "title": "WealthGuide Skill Workspace",
+          "icon": "media/icon.svg"
+        }
+      ],
+      "panel": [
+        {
+          "id": "skillStudioPlugins",
+          "title": "WealthGuide Skill Workspace",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "WealthGuide Skill Workspace",
+      "properties": {
+        "skillStudio.googleDesktopClientId": {
+          "type": "string",
+          "default": "",
+          "description": "Overrides the built-in Google desktop OAuth client id. Leave empty to use the client shipped with WealthGuide Skill Workspace."
+        }
+      }
+    },
+    "views": {
+      "skill-studio": [
+        {
+          "type": "webview",
+          "id": "skillStudio.launcher",
+          "name": "WealthGuide Skill Workspace"
+        }
+      ],
+      "skillStudioPlugins": [
+        {
+          "id": "skillStudio.pluginSlot",
+          "name": "Plugin",
+          "when": "false"
+        }
+      ]
+    }
+  }
+}

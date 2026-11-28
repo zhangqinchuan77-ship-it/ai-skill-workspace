@@ -1,0 +1,50 @@
+{
+  "name": "javascript",
+  "displayName": "JavaScript",
+  "description": "Symbol search and a JavaScript debugger",
+  "version": "1.0.0",
+  "publisher": "skill-studio",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Debuggers"
+  ],
+  "activationEvents": [],
+  "defaultInstalled": true,
+  "contributes": {
+    "languages": [
+      {
+        "id": "javascript",
+        "aliases": [
+          "JavaScript"
+        ],
+        "extensions": [
+          ".js",
+          ".mjs",
+          ".cjs",
+          ".jsx",
+          ".ts",
+          ".tsx"
+        ]
+      }
+    ],
+    "breakpoints": [
+      {
+        "language": "javascript"
+      }
+    ],
+    "debuggers": [
+      {
+        "type": "javascript",
+        "label": "JavaScript",
+        "extensions": [
+          ".js",
+          ".mjs",
+          ".cjs"
+        ]
+      }
+    ]
+  }
+}

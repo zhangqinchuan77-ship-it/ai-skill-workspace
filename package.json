@@ -1,0 +1,29 @@
+{
+  "name": "skill-studio",
+  "private": true,
+  "license": "LicenseRef-Skill-Studio-Source-Available",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5175 --strictPort",
+    "build": "vite build",
+    "build:extension": "vite build --config vite.webview.config.js",
+    "preview": "vite preview --host 127.0.0.1 --port 5175 --strictPort",
+    "test": "node --test src/lib/generate.test.mjs src/lib/runPreview.test.mjs src/lib/github.test.mjs src/lib/dialects.test.mjs src/lib/upload.test.mjs src/lib/models.test.mjs src/lib/scaffold.test.mjs src/lib/vectors.test.mjs src/lib/hierarchy.test.mjs src/lib/controls.test.mjs src/lib/experience.test.mjs src/lib/complete.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sql.js": "^1.12.0"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.1",
+    "mysql2": "^3.11.5",
+    "mssql": "^11.0.1",
+    "mongodb": "^6.11.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}

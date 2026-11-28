@@ -1,0 +1,28 @@
+{
+  "name": "markdown",
+  "displayName": "Markdown",
+  "description": "Rendered preview in the editor",
+  "version": "1.0.0",
+  "publisher": "skill-studio",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [],
+  "defaultInstalled": true,
+  "contributes": {
+    "languages": [
+      {
+        "id": "markdown",
+        "aliases": [
+          "Markdown"
+        ],
+        "extensions": [
+          ".md"
+        ]
+      }
+    ]
+  }
+}
