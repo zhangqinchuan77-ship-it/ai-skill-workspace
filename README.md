@@ -1,6 +1,6 @@
-# skill-studio
+# AI Skill Workspace
 
-Skill Studio is the local IDE for Agent Skills. It edits the folder you open on this computer. Account, catalog, plan, and signed-in model requests go to [https://www.invest-pro.ai](https://www.invest-pro.ai). Closing the app does not upload that folder.
+AI Skill Workspace is the local IDE for Agent Skills. It edits the folder you open on this computer. Account, catalog, plan, and signed-in model requests go to [https://www.invest-pro.ai](https://www.invest-pro.ai). Closing the app does not upload that folder.
 
 Project home:
 
