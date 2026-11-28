@@ -1,5 +1,9 @@
 # skill-studio
 
+Project home:
+
+![Skill Workspace project home](docs/project-home.jpg)
+
 Source is published under the Skill Studio Source-Available License in `LICENSE`.
 This is not an OSI open source license.
 
